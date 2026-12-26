@@ -854,6 +854,8 @@ Change Log
 UNRELEASED
 ~~~~~~~~~~
 
+* B903: also report classes whose ``__init__`` annotates the attributes it
+  assigns, as in ``self.x: int = x``.
 * B017: treat ``match=""`` like ``match=None``, as an empty pattern matches every
   message.
 * B950: count only the whitespace before a long URL or path when deciding whether
